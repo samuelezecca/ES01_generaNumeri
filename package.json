@@ -1,0 +1,24 @@
+{
+  "name": "es01",
+  "version": "1.0.0",
+  "description": "Sito web che genera numeri",
+  "homepage": "https://github.com/samuelezecca/ES01_generaNumeri#readme",
+  "bugs": {
+    "url": "https://github.com/samuelezecca/ES01_generaNumeri/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samuelezecca/ES01_generaNumeri.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
